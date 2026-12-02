@@ -26,12 +26,12 @@
                                         <div class="overlay-content p-3" style="color: #000000;">
                                             <h6 class="fw-bold">Crédito C-MOVIL</h6>
                                             <hr class="border-light">
-                                        <ul class="list-unstyled small text-start"  style="color: #000000;">                      
-                                                <li><strong>Plazos:</strong> 6 - 36 Meses</li>                                              
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 6 - 36 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 81%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 128.3%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1 - 2 %</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 94.4%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2 %</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -46,19 +46,19 @@
                                     <img src="assets/img/products/facil.jpeg" class="card-img-top" alt="C-FACIL">
                                     <div class="card-body text-center">
                                         <h5 class="fw-bold mb-0">C-FACIL</h5>
-                                        <small class="text-muted">Pasa  el mouse para más info</small>
+                                        <small class="text-muted">Pasa el mouse para más info</small>
                                     </div>
                                     <!-- Overlay de información -->
                                     <div class="card-overlay" style="border-radius: 12px;">
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito C-FACIL</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 3 - 24 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 3 - 24 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 71%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 105.5%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1%</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 90.7%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2%</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -80,19 +80,19 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">C-ESPECIAL NUEVO</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 1 - 60 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 1 - 60 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 41.5%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 53.8%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1 - 2 %</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 62.3%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2%</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
                                     </div>
                                 </div>
                             </div>
-                                                        <!-- tarjeta de producto -->
+                            <!-- tarjeta de producto -->
                             <div class="col-10 col-md-4 col-lg-3">
                                 <div class="card h-100 border-orange shadow-sm animate__animated animate__flipInY product-card">
                                     <!-- cuerpo de la tarjeta -->
@@ -106,12 +106,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">C-EMPRENDEDOR NUEVO</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 6 - 12 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 6 - 12 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 60.5%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 86.8%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1%</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 97.3%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2%</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -138,19 +138,19 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito C-COSECHA</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 3 - 12 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 3 - 12 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 71%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 82.2%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1%</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 68.1%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2%</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
                                     </div>
                                 </div>
                             </div>
-                                                        <!-- tarjeta de producto -->
+                            <!-- tarjeta de producto -->
                             <div class="col-10 col-md-4 col-lg-3">
                                 <div class="card h-100 border-orange shadow-sm animate__animated animate__flipInY product-card">
                                     <!-- cuerpo de la tarjeta -->
@@ -164,12 +164,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito C-LIQUIDEZ</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 3 - 6 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 3 - 6 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 62%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 84.4%</li>
-                                                <li><strong>*Comisión por apertura:</strong> No aplica</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 84.5%</li>
+                                                <li><strong>*Comisión por apertura:</strong> No prevé comisión</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -191,12 +191,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito C-MUJER</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 1 - 4 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 1 - 4 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 76%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 112.7%</li>
-                                                <li><strong>*Comisión por apertura:</strong> No Aplica</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 115.5%</li>
+                                                <li><strong>*Comisión por apertura:</strong> No prevé comisión</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -210,7 +210,7 @@
                                     <!-- cuerpo de la tarjeta -->
                                     <img src="assets/img/products/credicontado.jpeg" class="card-img-top" alt="CREDICONTADO">
                                     <div class="card-body text-center">
-                                        <h5 class="fw-bold mb-0" >CREDICONTADO</h5>
+                                        <h5 class="fw-bold mb-0">CREDICONTADO</h5>
                                         <small class="text-muted">Pasa el mouse para más info</small>
                                     </div>
                                     <!-- Overlay de información -->
@@ -218,12 +218,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito CREDICONTADO</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 1 - 3 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 1 - 3 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 38%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 61.9%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1 - 2 %</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 166.3%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2 %</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -250,12 +250,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">C-DISTRIBUIDOR NUEVO</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 1 - 48 Meses</li>                                                
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 1 - 48 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 31%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 38.8%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1 - 2 %</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 31.0%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2 %</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
@@ -276,12 +276,12 @@
                                         <div class="overlay-content p-3">
                                             <h6 class="fw-bold" style="color: #000000;">Crédito C-AUTO</h6>
                                             <hr class="border-light">
-                                            <ul class="list-unstyled small text-start"  style="color: #000000;">
-                                                <li><strong>Plazos:</strong> 12 - 60 Meses</li>                                                 
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 12 - 60 Meses</li>
                                                 <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
                                                 <li><strong>*Tasa de interés promedio anual:</strong> 33%</li>
-                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 41%</li>
-                                                <li><strong>*Comisión por apertura:</strong> 1 - 2 %</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 33%</li>
+                                                <li><strong>*Comisión por apertura:</strong> 2 %</li>
                                             </ul>
                                             <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
                                         </div>
