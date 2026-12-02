@@ -288,6 +288,32 @@
                                     </div>
                                 </div>
                             </div>
+                            <!-- tarjeta de producto -->
+                            <div class="col-10 col-md-4 col-lg-3">
+                                <div class="card h-100 border-orange shadow-sm animate__animated animate__flipInY product-card">
+                                    <!-- cuerpo de la tarjeta -->
+                                    <img src="assets/img/products/auto.jpeg" class="card-img-top" alt="C-AUTO">
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold mb-0">C-PREFERENTE</h5>
+                                        <small class="text-muted">Pasa el mouse para más info</small>
+                                    </div>
+                                    <!-- Overlay de información -->
+                                    <div class="card-overlay" style="border-radius: 12px;">
+                                        <div class="overlay-content p-3">
+                                            <h6 class="fw-bold" style="color: #000000;">Crédito C-PREFERENTE</h6>
+                                            <hr class="border-light">
+                                            <ul class="list-unstyled small text-start" style="color: #000000;">
+                                                <li><strong>Plazos:</strong> 3 - 12 Meses</li>
+                                                <li><strong>Requisitos:</strong> Identificación oficial, comprobante de domicilio y estado de cuenta </li>
+                                                <li><strong>*Tasa de interés promedio anual:</strong> 66%</li>
+                                                <li><strong>*CAT Promedio anual sin IVA y para fines informativos:</strong> 91.9%</li>
+                                                <li><strong>*Comisión por apertura:</strong> No prevé comisión</li>
+                                            </ul>
+                                            <img src="assets/img/logo-vertical.png" style="width: 50px; opacity: 1;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
